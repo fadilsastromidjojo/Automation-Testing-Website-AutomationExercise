@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 def page():
     with sync_playwright() as p:
         # headless = True akan jalan dibelakang kalo false dia akan tampil
-        browser = p.chromium.launch(headless=False, slow_mo=800)
+        browser = p.chromium.launch(headless=True)
         page = browser.new_page()
         yield page
         browser.close()
