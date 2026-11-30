@@ -1,0 +1,11 @@
+import pytest
+from playwright.sync_api import sync_playwright
+
+@pytest.fixture
+def page():
+    with sync_playwright() as p:
+        # headless = True akan jalan dibelakang kalo false dia akan tampil
+        browser = p.chromium.launch(headless=False, slow_mo=800)
+        page = browser.new_page()
+        yield page
+        browser.close()
