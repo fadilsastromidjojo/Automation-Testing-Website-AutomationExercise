@@ -49,3 +49,19 @@ SEARCH_KATALOG = {
         "expected_result_2": ["Soft Stretch Jeans","Regular Fit Straight Jeans","Grunt Blue Slim Fit Jeans"]
     },
 }
+
+CATEGORY_PRODUCT = {
+    "label_category_women": {
+        "dress": "Women - Dress Products",
+        "tops": "Women - Tops Products",
+        "saree": "Women - Saree Products"
+    },
+    "label_category_men": {
+        "tshirt": "Men - Tshirts Products",
+        "jeans": "Men - Jeans Products"
+    },
+    "label_category_kids": {
+        "dress": "Kids - Dress Products",
+        "tops & tshirt": "Kids - Tops & Shirts Products"
+    }
+}
