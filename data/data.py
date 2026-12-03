@@ -65,3 +65,16 @@ CATEGORY_PRODUCT = {
         "tops & tshirt": "Kids - Tops & Shirts Products"
     }
 }
+
+BRAND_PRODUCTS = {
+    "label_brand":{
+        "polo": "Brand - Polo Products",
+        "h&m": "Brand - H&M Products",
+        "madame": "Brand - Madame Products",
+        "mast_harbour": "Brand - Mast & Harbour Products",
+        "babyhug": "Brand - Babyhug Products",
+        "allen_solly": "Brand - Allen Solly Junior Products",
+        "kookie_kids": "Brand - Kookie Kids Products",
+        "biba": "Brand - Biba Products"
+    }
+}

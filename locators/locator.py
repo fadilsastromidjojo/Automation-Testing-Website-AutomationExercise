@@ -26,4 +26,15 @@ class locator:
     kids_dress = 'a[href="/category_products/4"]'
     kids_tops_shirt = 'a[href="/category_products/5"]'
     label_product = "get_by_text"
+
+    #Menu brand product
+    polo = 'a[href="/brand_products/Polo"]'
+    h_and_m = 'a[href="/brand_products/H&M"]'
+    madame = 'a[href="/brand_products/Madame"]'
+    mast_n_harbour = 'a[href="/brand_products/Mast & Harbour"]'
+    babyhug = 'a[href="/brand_products/Babyhug"]'
+    allen_solly = 'a[href="/brand_products/Allen Solly Junior"]'
+    kookie_kids = 'a[href="/brand_products/Kookie Kids"]'
+    biba = 'a[href="/brand_products/Biba"]'
+    label_brands = "get_by_text"
     
