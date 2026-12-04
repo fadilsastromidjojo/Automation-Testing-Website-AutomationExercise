@@ -26,4 +26,34 @@ class locator:
     kids_dress = 'a[href="/category_products/4"]'
     kids_tops_shirt = 'a[href="/category_products/5"]'
     label_product = "get_by_text"
+
+    #Menu brand product
+    polo = 'a[href="/brand_products/Polo"]'
+    h_and_m = 'a[href="/brand_products/H&M"]'
+    madame = 'a[href="/brand_products/Madame"]'
+    mast_n_harbour = 'a[href="/brand_products/Mast & Harbour"]'
+    babyhug = 'a[href="/brand_products/Babyhug"]'
+    allen_solly = 'a[href="/brand_products/Allen Solly Junior"]'
+    kookie_kids = 'a[href="/brand_products/Kookie Kids"]'
+    biba = 'a[href="/brand_products/Biba"]'
+    label_brands = "get_by_text"
+
+    #product checkout payment
+    add_to_cart = 'a.btn.btn-default.add-to-cart[data-product-id="1"]'
+    add_to_cart_success = "get_by_text"
+    continue_shopping = ("button", "Continue Shopping", True)
+    view_cart = 'a[href="/view_cart"]:has-text("View Cart")'
+    cart_info = ("#cart_info")
+    process_to_checkout = "get_by_text"
+    place_order = ("link", "Place Order", True)
+    payment_form = "#payment-form"
+    input_name_card = '[data-qa="name-on-card"]'
+    input_card_number = '[data-qa="card-number"]'
+    input_cvc = '[data-qa="cvc"]'
+    input_expired_month = '[data-qa="expiry-month"]'
+    input_expired_year = '[data-qa="expiry-year"]'
+    button_pay_confirm = ("button", "Pay and Confirm Order", True)
+    label_confirm_payment = "get_by_text"
+    button_continue = ("link", "Continue", True)
+
     

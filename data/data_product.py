@@ -1,23 +1,3 @@
-LOGIN_DATA = {
-    "valid_user": {
-        "label": "Logged in as Fadil",
-        "email": "fadilsastromidjojo1@gmail.com",
-        "password": "cobacoba123"
-    },
-    "invalid_email": {
-        "email": "fadilsastromidjojo123@gmail.com",
-        "password": "cobacoba123"
-    },
-    "invalid_password": {
-        "email": "fadilsastromidjojo1@gmail.com",
-        "password": "nusacode123"
-    },
-    "invalid_email_and_password": {
-        "email": "cobacoba@gmail.com",
-        "password": "nusacode123"
-    }
-}
-
 SEARCH_KATALOG = {
     "input_valid_katalog": {
         "keyword": "summer white top",
@@ -63,5 +43,18 @@ CATEGORY_PRODUCT = {
     "label_category_kids": {
         "dress": "Kids - Dress Products",
         "tops & tshirt": "Kids - Tops & Shirts Products"
+    }
+}
+
+BRAND_PRODUCTS = {
+    "label_brand":{
+        "polo": "Brand - Polo Products",
+        "h&m": "Brand - H&M Products",
+        "madame": "Brand - Madame Products",
+        "mast_harbour": "Brand - Mast & Harbour Products",
+        "babyhug": "Brand - Babyhug Products",
+        "allen_solly": "Brand - Allen Solly Junior Products",
+        "kookie_kids": "Brand - Kookie Kids Products",
+        "biba": "Brand - Biba Products"
     }
 }
