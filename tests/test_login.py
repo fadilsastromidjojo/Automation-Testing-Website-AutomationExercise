@@ -1,5 +1,5 @@
 from pages.pages_login import LoginPage
-from data.data import LOGIN_DATA
+from data.data_login import LOGIN_DATA
 from utils.config import *
 from playwright.sync_api import expect
 

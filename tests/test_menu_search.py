@@ -1,5 +1,5 @@
 from pages.pages_search import MenuSearch
-from data.data import *
+from data.data_product import *
 from playwright.sync_api import expect
 
 def test_valid_search_katalog(login):

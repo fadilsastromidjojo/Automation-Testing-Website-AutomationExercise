@@ -1,5 +1,5 @@
 from pages.pages_brands import Brands
-from data.data import *
+from data.data_product import *
 from playwright.sync_api import expect
 
 def test_brand_product(login):
